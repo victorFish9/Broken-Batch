@@ -1,0 +1,70 @@
+2025-12-03 20:26:24,105 - INFO - tarting Nightly Batch Import: Staging -> Production
+2025-12-03 20:26:24,146 - INFO - Fetching data from staging_sales_data...
+2025-12-03 20:26:24,147 - ERROR - Database error occurred.
+2025-12-03 20:26:24,147 - ERROR - Error Details: column "product_sku" does not exist
+LINE 1: SELECT transaction_id, customer_id, product_sku, sale_date, ...
+                                            ^
+HINT:  Perhaps you meant to reference the column "staging_sales_data.product_id".
+
+2025-12-03 20:26:24,147 - INFO - Database connection closed.
+2025-12-07 19:53:43,012 - INFO - tarting Nightly Batch Import: Staging -> Production
+2025-12-07 19:53:43,152 - INFO - Fetching data from staging_sales_data...
+2025-12-07 19:53:43,161 - ERROR - Database error occurred.
+2025-12-07 19:53:43,161 - ERROR - Error Details: column "product_sku" does not exist
+LINE 1: SELECT transaction_id, customer_id, product_sku, sale_date, ...
+                                            ^
+HINT:  Perhaps you meant to reference the column "staging_sales_data.product_id".
+
+2025-12-07 19:53:43,161 - INFO - Database connection closed.
+2025-12-07 19:55:54,099 - INFO - tarting Nightly Batch Import: Staging -> Production
+2025-12-07 19:55:54,259 - INFO - Fetching data from staging_sales_data...
+2025-12-07 19:55:54,262 - INFO - Fetched 10 rows to process.
+2025-12-07 19:55:54,267 - ERROR - CRITICAL FAILURE processing Transaction a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11
+2025-12-07 19:55:54,267 - ERROR - Error Details: relation "production_sales" does not exist
+LINE 2:                     INSERT INTO production_sales 
+                                        ^
+
+2025-12-07 19:55:54,267 - ERROR - Database error occurred.
+2025-12-07 19:55:54,267 - ERROR - Error Details: relation "production_sales" does not exist
+LINE 2:                     INSERT INTO production_sales 
+                                        ^
+
+2025-12-07 19:55:54,267 - INFO - Database connection closed.
+2025-12-07 19:56:53,727 - INFO - tarting Nightly Batch Import: Staging -> Production
+2025-12-07 19:56:53,754 - INFO - Fetching data from staging_sales_data...
+2025-12-07 19:56:53,756 - INFO - Fetched 10 rows to process.
+2025-12-07 19:56:53,757 - ERROR - CRITICAL FAILURE processing Transaction a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11
+2025-12-07 19:56:53,757 - ERROR - Error Details: column "product_sku" of relation "sales_data" does not exist
+LINE 3:                     (transaction_id, customer_id, product_sk...
+                                                          ^
+
+2025-12-07 19:56:53,757 - ERROR - Database error occurred.
+2025-12-07 19:56:53,757 - ERROR - Error Details: column "product_sku" of relation "sales_data" does not exist
+LINE 3:                     (transaction_id, customer_id, product_sk...
+                                                          ^
+
+2025-12-07 19:56:53,757 - INFO - Database connection closed.
+2025-12-07 19:57:25,221 - INFO - tarting Nightly Batch Import: Staging -> Production
+2025-12-07 19:57:25,260 - INFO - Fetching data from staging_sales_data...
+2025-12-07 19:57:25,261 - INFO - Fetched 10 rows to process.
+2025-12-07 19:57:25,268 - ERROR - CRITICAL FAILURE processing Transaction a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11
+2025-12-07 19:57:25,268 - ERROR - Error Details: duplicate key value violates unique constraint "sales_data_transaction_id_key"
+DETAIL:  Key (transaction_id)=(a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11) already exists.
+
+2025-12-07 19:57:25,268 - ERROR - Database error occurred.
+2025-12-07 19:57:25,268 - ERROR - Error Details: duplicate key value violates unique constraint "sales_data_transaction_id_key"
+DETAIL:  Key (transaction_id)=(a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11) already exists.
+
+2025-12-07 19:57:25,268 - INFO - Database connection closed.
+2025-12-07 19:57:46,298 - INFO - tarting Nightly Batch Import: Staging -> Production
+2025-12-07 19:57:46,315 - INFO - Fetching data from staging_sales_data...
+2025-12-07 19:57:46,316 - INFO - Fetched 10 rows to process.
+2025-12-07 19:57:46,319 - ERROR - CRITICAL FAILURE processing Transaction a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11
+2025-12-07 19:57:46,319 - ERROR - Error Details: duplicate key value violates unique constraint "sales_data_transaction_id_key"
+DETAIL:  Key (transaction_id)=(a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11) already exists.
+
+2025-12-07 19:57:46,320 - ERROR - Database error occurred.
+2025-12-07 19:57:46,320 - ERROR - Error Details: duplicate key value violates unique constraint "sales_data_transaction_id_key"
+DETAIL:  Key (transaction_id)=(a0eebc99-9c0b-4ef8-bb6d-6bb9bd380a11) already exists.
+
+2025-12-07 19:57:46,320 - INFO - Database connection closed.
